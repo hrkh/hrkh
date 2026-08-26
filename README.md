@@ -1,16 +1,34 @@
-## Hi there 👋
+## Hi, I'm Hiroki 👋
 
-<!--
-**hrkh/hrkh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a data engineer based in Japan with 6+ years of experience.
 
-Here are some ideas to get you started:
+I work on ETL/ELT pipelines, feature engineering, data modeling, and cloud infrastructure.  
+I like data engineering because it involves working across data, software, and infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+
+- **Languages:** Python, Go, TypeScript
+- **Data:** BigQuery, dbt
+- **Cloud:** Google Cloud, AWS
+- **Infrastructure:** Terraform, Terragrunt
+- **CI/CD:** GitHub Actions
+
+### Interests
+
+- Data modeling and semantic layers
+- AI agents for data analysis
+- Model Context Protocol (MCP)
+
+### Open Source Contributions
+
+- [Apache Airflow #13490](https://github.com/apache/airflow/pull/13490): Fixed template field handling in an S3 sensor
+- [google-cloud-bigquery #2093](https://github.com/googleapis/python-bigquery/pull/2093): Added support for BigQuery table resource tags
+
+### Languages
+
+- Japanese: Native
+- English: Intermediate
+
+### Elsewhere
+
+- X: [@hrkhjp](https://x.com/hrkhjp)
